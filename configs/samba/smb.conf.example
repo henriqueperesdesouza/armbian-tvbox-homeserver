@@ -1,0 +1,11 @@
+# Adicione esta seção ao final de /etc/samba/smb.conf
+# Depois valide com: sudo testparm && sudo systemctl restart smbd nmbd
+
+[Publico]
+   path = /mnt/hd_externo
+   browseable = yes
+   writable = yes
+   guest ok = yes
+   force user = root
+   create mask = 0777
+   directory mask = 0777

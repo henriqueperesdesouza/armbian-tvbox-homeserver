@@ -1,0 +1,8 @@
+[Unit]
+Description=TV Box Health Monitor (Telegram + Healthchecks.io)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/tvbox-monitor.sh

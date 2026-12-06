@@ -1,0 +1,16 @@
+# Variáveis de ambiente e segredos reais
+*.env
+.env.*
+!*.env.example
+
+# Arquivos de estado, logs e backups temporários
+*.state
+*.log
+*.bak
+*.old
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/

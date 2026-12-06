@@ -1,0 +1,8 @@
+# Salve em /etc/fail2ban/jail.local
+# No Debian 12 Bookworm, requer: sudo apt install -y python3-systemd
+
+[sshd]
+enabled = true
+backend = systemd
+maxretry = 5
+bantime = 1h

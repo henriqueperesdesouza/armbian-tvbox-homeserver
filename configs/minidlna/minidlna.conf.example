@@ -1,0 +1,10 @@
+# Exemplo enxuto para /etc/minidlna.conf
+# Após editar: sudo systemctl restart minidlna
+
+media_dir=V,/mnt/hd_externo
+port=8200
+friendly_name=homeserver
+inotify=yes
+album_art_names=Cover.jpg/cover.jpg/AlbumArtSmall.jpg/albumartsmall.jpg
+album_art_names=AlbumArt.jpg/albumart.jpg/Album.jpg/album.jpg
+album_art_names=Folder.jpg/folder.jpg/Thumb.jpg/thumb.jpg
